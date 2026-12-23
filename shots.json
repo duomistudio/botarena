@@ -1,0 +1,6 @@
+[
+  { "name": "1-arena.png", "query": "?screen=arena&a=taktik-2&b=marge&seed=2026&step=37" },
+  { "name": "2-replay.png", "query": "?screen=replay&a=taktik-2&b=marge&seed=2026&step=37" },
+  { "name": "3-leaderboard.png", "query": "?screen=leaderboard" },
+  { "name": "4-compare.png", "query": "?screen=compare" }
+]
