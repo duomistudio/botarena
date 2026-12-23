@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — sealed-bid delivery duels</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">◆</span> BotArena <small>sealed-bid delivery</small></div>
+  <nav id="nav">
+    <button data-screen="arena">Arena</button>
+    <button data-screen="replay">Replay</button>
+    <button data-screen="leaderboard">Leaderboard</button>
+    <button data-screen="compare">Version compare</button>
+    <button data-screen="dev">Developer</button>
+  </nav>
+</header>
+<main id="app"></main>
+<footer class="foot">30 orders · size 1–5 · ceiling 8–28 · 24 capacity per bot per leg · cost 3/unit · bid must be &gt; cost and ≤ ceiling · lowest valid bid wins · tie → <b>Seat 1</b> · seats swap for leg 2 · offline, no network</footer>
+<script src="src/duel-engine.js"></script>
+<script src="src/bot-interface.js"></script>
+<script src="src/league-and-compare.js"></script>
+<script src="src/duel-log-json.js"></script>
+<script src="src/screens.js"></script>
+</body>
+</html>
